@@ -2,11 +2,27 @@
   "name": "playwright_agent_demo",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/Priya-Chellaiah28/Playwright_Demo#readme",
+  "bugs": {
+    "url": "https://github.com/Priya-Chellaiah28/Playwright_Demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Priya-Chellaiah28/Playwright_Demo.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
   "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
   "scripts": {},
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "playwright-core": "^1.57.0",
+    "undici-types": "^7.16.0"
+  },
   "devDependencies": {
     "@playwright/test": "^1.57.0",
     "@types/node": "^25.0.9"
